@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>あおぞらペイント｜外壁塗装の制作サンプル</title>
+<meta name="description" content="外壁塗装・屋根塗装の集客用ランディングページの制作サンプルです（架空の会社です）。スマホ下部の固定電話ボタンと短い問い合わせ導線がポイントです。">
+<style>
+:root{--ink:#1d2a33;--sky:#2e6da4;--sky-d:#1f4e79;--accent:#e8a33d;--bg:#ffffff;--bg2:#f2f7fb;--line:#d8e2ea;--radius:10px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Noto Sans JP",sans-serif;color:var(--ink);font-size:16px;line-height:1.8;padding-bottom:56px}
+img{max-width:100%;display:block}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;max-width:1100px;margin:0 auto}
+.logo{font-weight:700;font-size:20px;letter-spacing:.06em;color:var(--sky-d)}
+.hbtn{background:var(--accent);color:#fff;text-decoration:none;padding:8px 18px;border-radius:var(--radius);font-weight:700}
+.hero{position:relative;min-height:88svh;display:flex;align-items:flex-end;color:#fff}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,25,40,.15),rgba(10,25,40,.72))}
+.hero .inner{position:relative;z-index:1;padding:48px 0 56px;width:100%}
+.sample-tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.6);padding:2px 12px;border-radius:99px;font-size:12px;letter-spacing:.08em}
+.hero h1{font-size:34px;line-height:1.4;letter-spacing:.04em;margin:16px 0 12px}
+.hero p{max-width:560px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:var(--radius)}
+.btn-a{background:var(--accent);color:#fff}
+.btn-b{background:#fff;color:var(--sky-d)}
+section{padding:72px 0}
+section.alt{background:var(--bg2)}
+.label{color:var(--sky);font-size:12px;letter-spacing:.28em;font-weight:700}
+h2{font-size:26px;line-height:1.5;margin:8px 0 28px;letter-spacing:.03em}
+.cards{display:grid;gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.card h3{font-size:19px;margin-bottom:8px}
+.num{color:var(--sky);font-weight:700;font-size:13px;letter-spacing:.2em}
+.flow{display:grid;gap:14px}
+.flow div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{font-weight:700;cursor:pointer}
+.final{background:var(--sky-d);color:#fff;text-align:center}
+.final h2{color:#fff}
+footer{padding:32px 0;text-align:center;font-size:13px;color:#5a6a75}
+.callbar{position:fixed;left:0;right:0;bottom:0;height:56px;display:flex;z-index:10}
+.callbar a{flex:1;display:flex;align-items:center;justify-content:center;color:#fff;text-decoration:none;font-weight:700}
+.callbar .tel{background:var(--accent)}
+.callbar .mail{background:var(--sky)}
+@media(min-width:768px){.hero h1{font-size:48px}.cards{grid-template-columns:repeat(3,1fr)}body{padding-bottom:0}.callbar{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">あおぞらペイント</div>
+  <a class="hbtn" href="tel:0120123456">電話する</a>
+</header>
+<main>
+  <div class="hero">
+    <img class="bg" src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?q=80&w=1600&auto=format&fit=crop" alt="外壁塗装の作業風景" fetchpriority="high">
+    <div class="inner wrap">
+      <span class="sample-tag">制作サンプル（架空の会社です）</span>
+      <h1>外壁の色あせ、<br>塗り替えの合図です。</h1>
+      <p>外壁塗装・屋根塗装・防水工事の専門店。現地調査と見積りは無料、見積り後のしつこい営業はしません。</p>
+      <div class="cta-row">
+        <a class="btn btn-a" href="tel:0120123456">電話で相談する</a>
+        <a class="btn btn-b" href="mailto:sample@example.com?subject=%E5%A4%96%E5%A3%81%E5%A1%97%E8%A3%85%E3%81%AE%E7%9B%B8%E8%AB%87">メールで問い合わせる</a>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="label">REASON</div>
+      <h2>選ばれる理由</h2>
+      <div class="cards">
+        <div class="card"><div class="num">01</div><h3>自社職人の直接施工</h3><p>下請けに丸投げせず、自社の職人が調査から仕上げまで担当します。中間マージンがない分、見積りは正直に。</p></div>
+        <div class="card"><div class="num">02</div><h3>塗料は3グレードから選択</h3><p>耐久年数と価格の違う3つの塗料プランを並べて提示。違いを説明したうえで、選ぶのはお客様です。</p></div>
+        <div class="card"><div class="num">03</div><h3>完工後の点検つき</h3><p>完工から1年後に無料点検を実施。塗膜の状態を確認し、気になる箇所はその場で相談できます。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="label">SERVICE</div>
+      <h2>対応工事</h2>
+      <div class="cards">
+        <div class="card"><h3>外壁塗装</h3><p>色あせ・ひび割れ・チョーキングが出たら塗り替え時期。高圧洗浄から下地補修、3回塗りで仕上げます。</p></div>
+        <div class="card"><h3>屋根塗装</h3><p>外壁と同時施工で足場代を節約。遮熱塗料のプランも用意しています。</p></div>
+        <div class="card"><h3>防水工事</h3><p>ベランダ・屋上の防水層の補修と再施工。雨漏りの原因調査から対応します。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="label">FLOW</div>
+      <h2>ご依頼の流れ</h2>
+      <div class="flow">
+        <div><strong>1. お電話・メール</strong>　住所と建物の種類を伺い、現地調査の日程を決めます。</div>
+        <div><strong>2. 現地調査（無料）</strong>　外壁の状態を診断し、写真つきで報告します。</div>
+        <div><strong>3. 見積り提示</strong>　塗料3グレードの見積りを並べて提示。その場で決める必要はありません。</div>
+        <div><strong>4. 施工・完工確認</strong>　近隣への挨拶から片付けまで。完工後は一緒に仕上がりを確認します。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt faq">
+    <div class="wrap">
+      <div class="label">FAQ</div>
+      <h2>よくある質問</h2>
+      <details><summary>見積りは本当に無料ですか</summary><p>はい。現地調査と見積り提示までは無料です。見積り後に契約しなくても費用はかかりません。</p></details>
+      <details><summary>工事期間はどれくらいですか</summary><p>一般的な戸建てで10日から2週間ほどです。天候により前後します。</p></details>
+      <details><summary>色はどうやって決めますか</summary><p>カラーシミュレーションと実際の塗料見本を用意します。近隣の景観に合う色も相談できます。</p></details>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <h2>外壁の色あせ、塗り替えの合図です。</h2>
+      <p>現地調査と見積りは無料です。まずは状態を見せてください。</p>
+      <div class="cta-row" style="justify-content:center">
+        <a class="btn btn-a" href="tel:0120123456">電話で相談する</a>
+        <a class="btn btn-b" href="mailto:sample@example.com?subject=%E5%A4%96%E5%A3%81%E5%A1%97%E8%A3%85%E3%81%AE%E7%9B%B8%E8%AB%87">メールで問い合わせる</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>あおぞらペイント（架空の会社です。このページはWeb制作の制作サンプルです）</footer>
+<div class="callbar">
+  <a class="tel" href="tel:0120123456">電話する</a>
+  <a class="mail" href="mailto:sample@example.com?subject=%E5%A4%96%E5%A3%81%E5%A1%97%E8%A3%85%E3%81%AE%E7%9B%B8%E8%AB%87">メールする</a>
+</div>
+</body>
+</html>
