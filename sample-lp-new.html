@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>あおぞらペイント｜外壁塗装の制作サンプル</title>
+<meta name="description" content="外壁塗装・屋根塗装・防水工事の専門店、あおぞらペイント。自社職人が直接施工し、塗料は3グレードから選べます。完工から1年後に無料点検。現地調査と見積りは無料です。ご相談は電話0120-123-456へ。制作サンプル（架空の会社です）。">
+<meta name="theme-color" content="#16364C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="あおぞらペイント">
+<meta property="og:title" content="あおぞらペイント｜外壁塗装の制作サンプル">
+<meta property="og:description" content="塗って終わりにしない、外壁塗装の専門店。現地調査と見積りは無料です。制作サンプル（架空の会社です）。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1503594384566-461fe158e797?q=80&amp;w=1200&amp;h=630&amp;auto=format&amp;fit=crop&amp;crop=top&amp;flip=h">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='4' fill='%2316364C'/%3E%3Ctext x='32' y='46' font-size='40' font-weight='700' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E%E3%81%82%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&amp;family=Zen+Kaku+Gothic+New:wght@700;900&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "あおぞらペイント",
+  "telephone": "0120-123-456",
+  "email": "sample@example.com"
+}
+</script>
+<script>
+/* JavaScriptが動く環境だけ、フェードインと開閉を有効にする */
+document.documentElement.classList.add('js');
+/* 写真が読み込めないとき、同じテーマの実写に差し替える */
+function useFallbackPhoto(img, photoId) {
+  img.onerror = null;
+  if (img.parentNode.tagName === 'PICTURE') {
+    img.parentNode.querySelectorAll('source').forEach(function (s) { s.remove(); });
+  }
+  img.removeAttribute('srcset');
+  img.src = 'https://images.unsplash.com/photo-' + photoId + '?q=80&w=1200&auto=format&fit=crop';
+}
+</script>
+<style>
+/* ---------- 色・文字・余白の一元管理 ---------- */
+:root {
+  /* 基調色（空の濃紺）と、その濃淡 */
+  --navy: #16364C;
+  --navy-deep: #0F283A;
+  --blue-1: #C5D8E2;
+  --blue-2: #8FB2C6;
+  --blue-3: #3F6F8C;
+  --pale: #EAF1F5;
+  --line: #C9D7E0;
+  --line-on-navy: #3B5B70;
+  --text: #1C303E;
+  --text-soft: #4A6070;
+  --white: #FFFFFF;
+  /* アクセント（電話・メールのボタンだけに使う） */
+  --accent: #EDB64E;
+  --accent-hover: #F4C76F;
+
+  --font-heading: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  --font-body: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+
+  --fs-xl: 45px;
+  --fs-l: min(32px, 7.2vw);
+  --fs-m: min(26px, 6.9vw);
+  --fs-s: 20px;
+  --fs-body: 16px;
+  --fs-note: 12px;
+
+  --pad: 20px;
+  --section: 96px;
+  --radius: 2px;
+  --header-h: 64px;
+  --bar-h: 56px;
+  --photo: saturate(.82) contrast(1.05);
+}
+@media (min-width: 768px) {
+  :root {
+    --fs-xl: 56px;
+    --fs-l: 40px;
+    --fs-m: 32px;
+    --fs-s: 24px;
+    --pad: 40px;
+    --section: 120px;
+    --header-h: 72px;
+  }
+}
+
+/* ---------- 基本 ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  padding-bottom: calc(var(--bar-h) + env(safe-area-inset-bottom));
+  background: var(--navy-deep);
+  color: var(--text);
+  font: 400 var(--fs-body)/1.8 var(--font-body);
+  line-break: strict;
+}
+h1, h2, h3, p, ol, dl, dd { margin: 0; padding: 0; }
+ol { list-style: none; }
+p { text-wrap: pretty; }
+p, h3 { word-break: auto-phrase; }
+img { display: block; width: 100%; height: auto; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--blue-3); outline-offset: 3px; }
+.on-navy :focus-visible { outline-color: var(--white); }
+.container { max-width: 1100px; margin-inline: auto; padding-inline: var(--pad); }
+@media (min-width: 768px) { .container { max-width: 1180px; } }
+.phrase { display: inline-block; }
+
+.section { padding-block: var(--section); background: var(--white); }
+.section.on-navy { background: var(--navy); color: var(--white); }
+.section-head { margin-bottom: 40px; }
+.section-label {
+  margin-bottom: 8px;
+  color: var(--blue-3);
+  font: 700 var(--fs-note)/1.4 var(--font-heading);
+  letter-spacing: .16em;
+}
+.on-navy .section-label { color: var(--blue-2); }
+.section-title, .card-title {
+  font-family: var(--font-heading);
+  line-height: 1.4;
+  letter-spacing: .08em;
+}
+.section-title { font-size: var(--fs-m); font-weight: 900; }
+.card-title { font-size: var(--fs-s); font-weight: 700; }
+
+.photo { overflow: hidden; background: var(--blue-2); }
+.photo img { height: 100%; object-fit: cover; filter: var(--photo); }
+.photo-3x2 { aspect-ratio: 3 / 2; }
+.photo-4x3 { aspect-ratio: 4 / 3; }
+
+/* ---------- ボタン・電話番号 ---------- */
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 8px 24px;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: var(--navy-deep);
+  font: 700 18px/1.4 var(--font-heading);
+  letter-spacing: .06em;
+  text-decoration: none;
+  transition: background-color .2s;
+}
+.button:hover { background: var(--accent-hover); }
+.button svg { flex: none; width: 20px; height: 20px; fill: currentColor; }
+.button-outline { border-color: var(--white); background: transparent; color: var(--white); font-size: 16px; }
+.button-outline:hover { background: rgba(255, 255, 255, .14); }
+.tel-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font: 700 20px/1.4 var(--font-heading);
+  letter-spacing: .04em;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+  white-space: nowrap;
+}
+
+/* ---------- ヘッダー ---------- */
+.site-header { background: var(--white); }
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  height: var(--header-h);
+}
+@media (min-width: 768px) { .site-header .container { max-width: none; } }
+.brand { display: flex; flex-direction: column; justify-content: center; color: var(--navy); }
+.brand-name { font: 900 20px/1.3 var(--font-heading); letter-spacing: .08em; }
+.brand-name, .sample-note { white-space: nowrap; }
+.sample-note { color: var(--text-soft); font-size: var(--fs-note); line-height: 1.4; }
+.header-call {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 4px 16px;
+  border: 1px solid var(--navy);
+  border-radius: var(--radius);
+  color: var(--navy);
+  font: 700 16px/1.4 var(--font-heading);
+  letter-spacing: .04em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.header-call:hover { background: var(--pale); }
+.header-call .number { display: none; }
+@media (min-width: 768px) {
+  .brand { flex-direction: row; align-items: baseline; gap: 16px; }
+  .header-call .number { display: inline; }
+}
+
+/* ---------- ファーストビュー ---------- */
+.hero {
+  position: relative;
+  display: flex;
+  min-height: calc(100vh - var(--header-h));
+  min-height: calc(100svh - var(--header-h));
+  overflow: hidden;
+  background: var(--navy);
+  color: var(--white);
+}
+.hero-photo, .hero-photo img, .hero-coats, .hero-shade { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero-photo img { object-fit: cover; object-position: 50% 0; filter: var(--photo); }
+.hero-shade {
+  background: linear-gradient(180deg,
+    rgba(15, 40, 58, .8) 0%, rgba(15, 40, 58, .68) 26%, rgba(15, 40, 58, .55) 40%,
+    rgba(15, 40, 58, .86) 60%, rgba(15, 40, 58, .95) 100%);
+}
+/* 色あせた外壁が、3回塗りで元の色に戻る演出 */
+.hero-coats { display: flex; }
+.hero-coats span {
+  flex: 1;
+  margin-right: -1px;
+  -webkit-backdrop-filter: grayscale(1) sepia(.35) brightness(.82) contrast(.8);
+  backdrop-filter: grayscale(1) sepia(.35) brightness(.82) contrast(.8);
+  transform-origin: 50% 100%;
+  animation: coat .8s cubic-bezier(.6, 0, .25, 1) .5s both;
+}
+.hero-coats span:nth-child(2) { animation-delay: .8s; }
+.hero-coats span:nth-child(3) { animation-delay: 1.1s; }
+@keyframes coat { to { transform: scaleY(0); } }
+
+.hero-body {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding-block: 24px;
+}
+.hero-name {
+  margin-bottom: auto;
+  padding-bottom: 40px;
+  font: 900 var(--fs-xl)/1.25 var(--font-heading);
+  letter-spacing: .12em;
+}
+.hero-name span { display: block; }
+.hero-trades {
+  position: absolute;
+  top: 32px;
+  right: var(--pad);
+  font: 700 14px/1.8 var(--font-heading);
+  letter-spacing: .16em;
+  writing-mode: vertical-rl;
+}
+.hero-trades span + span { margin-top: 16px; }
+.hero-copy { font: 900 var(--fs-l)/1.4 var(--font-heading); letter-spacing: .08em; }
+.hero-sub { margin-top: 8px; }
+.hero-free {
+  align-self: flex-start;
+  margin-bottom: 16px;
+  padding: 4px 16px;
+  border-radius: var(--radius);
+  background: var(--white);
+  color: var(--navy);
+  font: 900 20px/1.6 var(--font-heading);
+  letter-spacing: .06em;
+}
+.hero-actions { display: grid; gap: 8px; margin-top: 16px; }
+.hero-actions .button-outline { min-height: 48px; }
+@media (min-width: 768px) {
+  .hero-body { padding-block: 64px; }
+  .hero-name { padding-bottom: 64px; }
+  .hero-name span { display: inline; }
+  .hero-trades { top: 150px; right: auto; font-size: 16px; writing-mode: horizontal-tb; }
+  .hero-trades span + span { margin: 0 0 0 16px; }
+  .hero-free { margin-bottom: 24px; font-size: 24px; }
+  .hero-sub { margin-top: 16px; }
+  .hero-actions { grid-template-columns: 280px 240px; gap: 16px; margin-top: 40px; }
+  .hero-actions .button, .hero-actions .button-outline { min-height: 64px; }
+}
+@media (min-width: 1024px) {
+  .hero { min-height: max(600px, calc(100svh - var(--header-h))); }
+  .hero-photo img { object-position: 50% 14%; }
+  .hero-shade { background: linear-gradient(90deg, rgba(15, 40, 58, .92) 0%, rgba(15, 40, 58, .84) 38%, rgba(15, 40, 58, .3) 66%, rgba(15, 40, 58, .12) 100%); }
+}
+
+@media (max-width: 359px) {
+  .brand-name { font-size: 18px; }
+  .header-call { padding-inline: 8px; }
+  .hero-trades { display: none; }
+}
+
+/* ---------- 選ばれる理由 ---------- */
+.reason { padding-block: 40px; border-top: 1px solid var(--line); }
+.reason:last-child { padding-bottom: 0; }
+.reason-text { margin-top: 24px; }
+.reason-number { display: block; margin-bottom: 8px; color: var(--blue-3); font: 900 var(--fs-m)/1 var(--font-heading); letter-spacing: .04em; }
+.reason-text p { margin-top: 16px; }
+@media (min-width: 768px) {
+  .reasons .section-head { margin-bottom: 64px; }
+  .reason { display: grid; grid-template-columns: 5fr 7fr; gap: 40px; align-items: start; }
+  .reason-text { order: -1; margin-top: 0; }
+}
+@media (min-width: 1024px) {
+  .reason { grid-template-columns: 1fr 600px; gap: 64px; padding-block: 64px; }
+  .reason { align-items: stretch; }
+  .reason-text { display: flex; flex-direction: column; }
+  .reason-number { margin-bottom: auto; font-size: var(--fs-xl); }
+}
+
+/* ---------- 対応工事 ---------- */
+.service + .service { margin-top: 64px; }
+.service-text { margin-top: 24px; }
+.service-text > p { margin-top: 16px; }
+.service-lead .photo { margin-inline: calc(var(--pad) * -1); }
+.wall-steps { margin-top: 24px; border-top: 1px solid var(--line-on-navy); }
+.wall-steps li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-block: 12px;
+  border-bottom: 1px solid var(--line-on-navy);
+  font: 700 16px/1.6 var(--font-heading);
+  letter-spacing: .08em;
+}
+.wall-steps li::before { content: ""; flex: none; width: 40px; height: 16px; background: var(--blue-3); }
+.wall-steps li:nth-child(2)::before { background: var(--blue-2); }
+.wall-steps li:nth-child(3)::before { background: var(--white); }
+.service-call { display: grid; gap: 24px; margin-top: 64px; padding-top: 40px; border-top: 1px solid var(--line-on-navy); }
+.service-call p { font: 700 var(--fs-s)/1.6 var(--font-heading); letter-spacing: .06em; }
+@media (min-width: 768px) {
+  .service-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px 40px; }
+  .service + .service { margin-top: 0; }
+  .service-lead { grid-column: 1 / -1; display: grid; grid-template-columns: 7fr 5fr; gap: 40px; align-items: end; }
+  .service-lead .photo { margin-right: 0; margin-left: calc(50% - 50vw); }
+  .service-lead .service-text { margin-top: 0; }
+  .service-call { grid-template-columns: 1fr 320px; align-items: center; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .service-lead .photo { margin-left: calc(var(--pad) * -1); }
+}
+@media (min-width: 1024px) {
+  .service-grid { column-gap: 64px; }
+  .service-lead { grid-template-columns: 640px 1fr; gap: 64px; }
+  .service-lead .photo { margin-left: min(calc(var(--pad) * -1), calc((1100px - 100vw) / 2)); }
+  .service-lead .photo-4x3 { aspect-ratio: auto; height: 560px; }
+  .service-late { margin-top: 64px !important; }
+}
+
+/* ---------- ご依頼の流れ ---------- */
+.flow-list { display: grid; gap: 40px; counter-reset: step; }
+.flow-step { position: relative; padding-left: 56px; }
+.flow-step::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: -40px;
+  left: 0;
+  width: 16px;
+  background: var(--blue-1);
+}
+.flow-step:nth-child(2)::before { background: var(--blue-2); }
+.flow-step:nth-child(3)::before { background: var(--blue-3); }
+.flow-step:nth-child(4)::before { bottom: 0; background: var(--navy); }
+.flow-number { display: block; color: var(--navy); font: 900 var(--fs-m)/1.2 var(--font-heading); }
+.flow-step .card-title { margin-top: 8px; }
+.flow-step p { margin-top: 8px; }
+@media (min-width: 1024px) {
+  .flow .section-head { margin-bottom: 64px; }
+  .flow-list { grid-template-columns: repeat(4, 1fr); gap: 0; }
+  .flow-step { padding: 40px 24px 0 0; }
+  .flow-step::before { right: 0; bottom: auto; width: auto; height: 16px; }
+  .flow-step:nth-child(4)::before { bottom: auto; }
+  .flow-step .card-title { font-size: 20px; }
+}
+
+/* ---------- よくある質問 ---------- */
+.section.faq { background: var(--pale); }
+.faq-list { border-top: 1px solid var(--blue-2); }
+.faq-item { border-bottom: 1px solid var(--blue-2); }
+.faq-item h3 { font-size: inherit; }
+.faq-button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  min-height: 80px;
+  padding: 16px 0;
+  border: 0;
+  background: none;
+  font: 700 18px/1.6 var(--font-heading);
+  letter-spacing: .04em;
+  text-align: left;
+  cursor: pointer;
+}
+.faq-mark { position: relative; flex: none; width: 16px; height: 16px; }
+.faq-mark::before, .faq-mark::after { content: ""; position: absolute; top: 7px; left: 0; width: 16px; height: 2px; background: var(--navy); transition: transform .3s; }
+.faq-button[aria-expanded="false"] .faq-mark::after { transform: rotate(90deg); }
+.faq-panel { display: grid; grid-template-rows: 1fr; transition: grid-template-rows .3s ease, visibility .3s; }
+.faq-panel > div { overflow: hidden; }
+.faq-panel p { padding: 0 32px 24px 0; }
+.js .faq-item:not(.is-open) .faq-panel { grid-template-rows: 0fr; visibility: hidden; }
+.faq-more { margin-top: 40px; }
+@media (min-width: 1024px) {
+  .faq .container { display: grid; grid-template-columns: 380px 1fr; column-gap: 64px; align-items: start; }
+  .faq .section-head { margin-bottom: 0; }
+}
+
+/* ---------- 最終のご案内 ---------- */
+.final { position: relative; overflow: hidden; background: var(--navy-deep); color: var(--white); }
+.final-photo { position: absolute; inset: 0; }
+.final-photo img { width: 100%; height: 100%; object-fit: cover; filter: var(--photo); }
+.final::before { content: ""; position: absolute; inset: 0; z-index: 1; background: rgba(15, 40, 58, .82); }
+.final .container { position: relative; z-index: 2; padding-block: 120px; }
+.final-title { font: 900 var(--fs-l)/1.4 var(--font-heading); letter-spacing: .08em; }
+.final-lead { margin-top: 24px; }
+.final-actions { display: grid; gap: 16px; margin-top: 40px; }
+.button-large { flex-direction: column; gap: 4px; min-height: 112px; }
+.button-large .button-row { display: flex; align-items: center; gap: 12px; font-size: 20px; }
+.button-large .number { font-size: 32px; font-weight: 900; line-height: 1.2; letter-spacing: .04em; }
+@media (min-width: 768px) {
+  .final .container { padding-block: 160px; }
+  .final-actions { grid-template-columns: minmax(0, 440px) minmax(0, 280px); align-items: end; }
+  .button-large .number { font-size: 40px; }
+  .final-actions .button-outline { min-height: 64px; }
+}
+
+/* ---------- フッター ---------- */
+.site-footer { padding-block: 64px 24px; background: var(--navy-deep); color: var(--white); }
+.footer-name { font: 900 var(--fs-s)/1.4 var(--font-heading); letter-spacing: .08em; }
+.footer-contact { display: flex; flex-direction: column; align-items: flex-start; margin-top: 16px; }
+.footer-mail { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 6px; }
+.footer-sample { margin-top: 16px; }
+.footer-credit { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line-on-navy); color: var(--blue-2); font-size: var(--fs-note); overflow-wrap: anywhere; }
+@media (min-width: 768px) {
+  .footer-contact { flex-direction: row; gap: 40px; }
+}
+
+/* ---------- スマホ用の固定バー ---------- */
+.call-bar {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 10;
+  padding-bottom: env(safe-area-inset-bottom);
+  background: var(--accent);
+  visibility: hidden;
+  transform: translateY(100%);
+  transition: transform .3s ease, visibility .3s;
+}
+.call-bar.is-visible { visibility: visible; transform: none; }
+.call-bar .button { min-height: var(--bar-h); border-radius: 0; }
+.call-bar .button:focus-visible { outline-color: var(--navy-deep); outline-offset: -5px; }
+@media (min-width: 768px) {
+  body { padding-bottom: 0; }
+  .call-bar { display: none; }
+}
+
+/* ---------- 動き ---------- */
+.js .fade { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+.js .fade.is-shown { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+  .js .fade { opacity: 1; transform: none; }
+  .hero-coats { display: none; }
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></symbol>
+</svg>
+
+<!-- ========== ヘッダー ========== -->
+<header class="site-header">
+  <div class="container">
+    <div class="brand">
+      <span class="brand-name">あおぞらペイント</span>
+      <span class="sample-note">制作サンプル（架空の会社です）</span>
+    </div>
+    <a class="header-call" href="tel:0120123456"><span class="number">0120-123-456</span>電話する</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ========== ファーストビュー ========== -->
+  <section class="hero on-navy" id="hero" aria-label="あおぞらペイントのご案内">
+    <picture class="hero-photo">
+      <source media="(min-width: 1024px)" width="1600" height="2400"
+        srcset="https://images.unsplash.com/photo-1503594384566-461fe158e797?q=80&amp;w=1600&amp;auto=format&amp;fit=crop&amp;flip=h">
+      <img src="https://images.unsplash.com/photo-1503594384566-461fe158e797?q=80&amp;w=800&amp;auto=format&amp;fit=crop"
+        width="800" height="1200" loading="eager" fetchpriority="high"
+        alt="青空の下に建つ、白い外壁と黒い屋根の戸建て住宅"
+        onerror="useFallbackPhoto(this,'1523217582562-09d0def993a6')">
+    </picture>
+    <div class="hero-coats" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="hero-shade"></div>
+    <div class="hero-body container">
+      <p class="hero-name"><span>あおぞら</span><span>ペイント</span></p>
+      <p class="hero-trades"><span>外壁塗装</span> <span>屋根塗装</span> <span>防水工事</span></p>
+      <p class="hero-free">現地調査と見積りは無料</p>
+      <h1 class="hero-copy">塗って終わりにしない、<br>外壁塗装の専門店。</h1>
+      <p class="hero-sub">自社職人が直接施工し、<span class="phrase">完工から1年後に無料点検。</span></p>
+      <div class="hero-actions">
+        <a class="button" href="tel:0120123456"><svg aria-hidden="true"><use href="#icon-phone"/></svg>電話で相談する</a>
+        <a class="button button-outline" href="mailto:sample@example.com">メールで問い合わせる</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 選ばれる理由 ========== -->
+  <section class="section reasons" aria-labelledby="reason-title">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="section-label" lang="en">REASON</p>
+        <h2 class="section-title" id="reason-title">頼んだ店が塗る。<br>そのあとも見る。</h2>
+      </div>
+
+      <article class="reason">
+        <div class="photo photo-3x2 fade">
+          <img src="https://images.unsplash.com/photo-1574359411659-15573a27fd0c?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.27&amp;fp-y=.34&amp;fp-z=1.5&amp;hue=-45&amp;sat=-40"
+            srcset="https://images.unsplash.com/photo-1574359411659-15573a27fd0c?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.27&amp;fp-y=.34&amp;fp-z=1.5&amp;hue=-45&amp;sat=-40 800w, https://images.unsplash.com/photo-1574359411659-15573a27fd0c?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.27&amp;fp-y=.34&amp;fp-z=1.5&amp;hue=-45&amp;sat=-40 1200w"
+            sizes="(min-width: 1024px) 600px, (min-width: 768px) 55vw, 100vw" width="1200" height="800" loading="lazy"
+            alt="はしごに上り、板張りの外壁に向かって作業する職人の後ろ姿"
+            onerror="useFallbackPhoto(this,'1562259949-e8e7689d7828')">
+        </div>
+        <div class="reason-text fade">
+          <span class="reason-number">01</span>
+          <h3 class="card-title">自社の職人が、<span class="phrase">直接施工します</span></h3>
+          <p>下請けに丸投げしません。中間マージンがない分、見積りは正直に出します。</p>
+        </div>
+      </article>
+
+      <article class="reason">
+        <div class="photo photo-3x2 fade">
+          <img src="https://images.unsplash.com/photo-1456086272160-b28b0645b729?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop"
+            srcset="https://images.unsplash.com/photo-1456086272160-b28b0645b729?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1456086272160-b28b0645b729?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w"
+            sizes="(min-width: 1024px) 600px, (min-width: 768px) 55vw, 100vw" width="1200" height="800" loading="lazy"
+            alt="色の違う塗料の缶が並び、はけを持つ手が1つを選んでいる様子"
+            onerror="useFallbackPhoto(this,'1562259949-e8e7689d7828')">
+        </div>
+        <div class="reason-text fade">
+          <span class="reason-number">02</span>
+          <h3 class="card-title">塗料は3グレードから、<span class="phrase">お客様が選びます</span></h3>
+          <p>耐久年数と価格の違う3つを用意しています。違いを説明したうえで、選んでいただきます。</p>
+        </div>
+      </article>
+
+      <article class="reason">
+        <div class="photo photo-3x2 fade">
+          <img src="https://images.unsplash.com/photo-1510627489930-0c1b0bfb6785?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop"
+            srcset="https://images.unsplash.com/photo-1510627489930-0c1b0bfb6785?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1510627489930-0c1b0bfb6785?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w"
+            sizes="(min-width: 1024px) 600px, (min-width: 768px) 55vw, 100vw" width="1200" height="800" loading="lazy"
+            alt="白い外壁に水色のよろい戸が映える、庭つきの平屋の戸建て"
+            onerror="useFallbackPhoto(this,'1599427303058-f04cbcf4756f')">
+        </div>
+        <div class="reason-text fade">
+          <span class="reason-number">03</span>
+          <h3 class="card-title">完工の1年後に、<span class="phrase">無料で点検します</span></h3>
+          <p>工事が終わったあとの状態を、もう一度確かめます。点検に費用はかかりません。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ========== 対応工事 ========== -->
+  <section class="section services on-navy" aria-labelledby="service-title">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="section-label" lang="en">SERVICE</p>
+        <h2 class="section-title" id="service-title"><span class="phrase">塗る前の下地から、</span><span class="phrase">雨漏りの原因まで見る。</span></h2>
+      </div>
+
+      <div class="service-grid">
+        <article class="service service-lead">
+          <div class="photo photo-4x3 fade">
+            <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+              srcset="https://images.unsplash.com/photo-1562259949-e8e7689d7828?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1562259949-e8e7689d7828?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+              sizes="(min-width: 768px) 60vw, 100vw" width="1600" height="1067" loading="lazy"
+              alt="白い壁に、ローラーで青い塗料を塗り重ねているところ"
+              onerror="useFallbackPhoto(this,'1503594384566-461fe158e797')">
+          </div>
+          <div class="service-text fade">
+            <h3 class="card-title">外壁塗装</h3>
+            <p>汚れを落とし、傷んだ下地を直してから塗ります。塗りは3回重ねます。</p>
+            <ol class="wall-steps">
+              <li>高圧洗浄</li>
+              <li>下地補修</li>
+              <li>3回塗り</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="service">
+          <div class="photo photo-4x3 fade">
+            <img src="https://images.unsplash.com/photo-1635424824849-1b09bdcc55b1?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop"
+              srcset="https://images.unsplash.com/photo-1635424824849-1b09bdcc55b1?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1635424824849-1b09bdcc55b1?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop 1200w"
+              sizes="(min-width: 768px) 50vw, 100vw" width="1200" height="900" loading="lazy"
+              alt="青空の下、命綱をつけて戸建ての屋根の上で作業する職人"
+              onerror="useFallbackPhoto(this,'1635424710928-0544e8512eae')">
+          </div>
+          <div class="service-text fade">
+            <h3 class="card-title">屋根塗装</h3>
+            <p>外壁と同時に施工すると、足場代を節約できます。遮熱塗料のプランもあります。</p>
+          </div>
+        </article>
+
+        <article class="service service-late">
+          <div class="photo photo-4x3 fade">
+            <img src="https://images.unsplash.com/photo-1438449805896-28a666819a20?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop"
+              srcset="https://images.unsplash.com/photo-1438449805896-28a666819a20?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1438449805896-28a666819a20?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop 1200w"
+              sizes="(min-width: 768px) 50vw, 100vw" width="1200" height="900" loading="lazy"
+              alt="強い雨が水面を打ち、しぶきと波紋が広がる様子"
+              onerror="useFallbackPhoto(this,'1534274988757-a28bf1a57c17')">
+          </div>
+          <div class="service-text fade">
+            <h3 class="card-title">防水工事</h3>
+            <p>ベランダや屋上の防水層を補修し、再施工します。雨漏りは、原因の調査から対応します。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="service-call fade">
+        <p><span class="phrase">どの工事が必要か、</span><span class="phrase">分からないままで大丈夫です。</span></p>
+        <a class="button" href="tel:0120123456"><svg aria-hidden="true"><use href="#icon-phone"/></svg>電話で相談する</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ご依頼の流れ ========== -->
+  <section class="section flow" aria-labelledby="flow-title">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="section-label" lang="en">FLOW</p>
+        <h2 class="section-title" id="flow-title"><span class="phrase">見積りを見てから、</span><span class="phrase">ゆっくり決められる。</span></h2>
+      </div>
+      <ol class="flow-list">
+        <li class="flow-step fade">
+          <span class="flow-number" aria-hidden="true">1</span>
+          <h3 class="card-title">電話・メール</h3>
+          <p>気になる場所をお聞かせください。</p>
+          <a class="tel-link" href="tel:0120123456">0120-123-456</a>
+        </li>
+        <li class="flow-step fade">
+          <span class="flow-number" aria-hidden="true">2</span>
+          <h3 class="card-title">現地調査<span class="phrase">（無料）</span></h3>
+          <p>建物の状態を調べ、写真つきで報告します。</p>
+        </li>
+        <li class="flow-step fade">
+          <span class="flow-number" aria-hidden="true">3</span>
+          <h3 class="card-title">見積り提示<span class="phrase">（無料）</span></h3>
+          <p>塗料3グレードを並べて提示します。その場で決める必要はなく、しつこい営業もしません。</p>
+        </li>
+        <li class="flow-step fade">
+          <span class="flow-number" aria-hidden="true">4</span>
+          <h3 class="card-title">施工・完工確認</h3>
+          <p>近隣への挨拶から片付けまで行います。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ========== よくある質問 ========== -->
+  <section class="section faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="section-label" lang="en">FAQ</p>
+        <h2 class="section-title" id="faq-title"><span class="phrase">電話の前に、</span><span class="phrase">気になる3つのこと。</span></h2>
+      </div>
+      <div class="fade">
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-1">見積りは本当に無料ですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+            <div class="faq-panel" id="faq-1"><div><p>はい、無料です。現地調査から見積り提示まで、契約しなくても費用はかかりません。</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-2">工事期間はどれくらいですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+            <div class="faq-panel" id="faq-2"><div><p>一般的な戸建てで、10日から2週間ほどです。天候によって前後します。</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-button" type="button" aria-expanded="false" aria-controls="faq-3">色はどうやって決めますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+            <div class="faq-panel" id="faq-3"><div><p>カラーシミュレーションと実際の塗料見本で決めます。画面と実物の両方で確かめられます。</p></div></div>
+          </div>
+        </div>
+        <p class="faq-more">ほかに聞きたいことは、<span class="phrase">お電話でどうぞ。</span><br><a class="tel-link" href="tel:0120123456">0120-123-456</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 最終のご案内 ========== -->
+  <section class="final on-navy" aria-labelledby="final-title">
+    <div class="final-photo">
+      <img src="https://images.unsplash.com/photo-1516156008625-3a9d6067fab5?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1516156008625-3a9d6067fab5?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1516156008625-3a9d6067fab5?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="100vw" width="1600" height="1067" loading="lazy"
+        alt="色とりどりの外壁の戸建てが並ぶ住宅街を、上から見た眺め"
+        onerror="useFallbackPhoto(this,'1605146769289-440113cc3d00')">
+    </div>
+    <div class="container">
+      <h2 class="final-title fade" id="final-title">塗って終わりにしない、<br>外壁塗装の専門店。</h2>
+      <p class="final-lead fade"><span class="phrase">現地調査と見積りは無料です。</span><span class="phrase">まずは状態を見せてください。</span></p>
+      <div class="final-actions fade">
+        <a class="button button-large" href="tel:0120123456">
+          <span class="button-row"><svg aria-hidden="true"><use href="#icon-phone"/></svg>電話で相談する</span>
+          <span class="number">0120-123-456</span>
+        </a>
+        <a class="button button-outline" href="mailto:sample@example.com">メールで問い合わせる</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ========== フッター ========== -->
+<footer class="site-footer on-navy">
+  <div class="container">
+    <p class="footer-name">あおぞらペイント</p>
+    <div class="footer-contact">
+      <a class="tel-link" href="tel:0120123456">0120-123-456</a>
+      <a class="footer-mail" href="mailto:sample@example.com">sample@example.com</a>
+    </div>
+    <p class="footer-sample">制作サンプル（架空の会社です）</p>
+    <p class="footer-credit">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- ========== スマホ用の固定バー ========== -->
+<div class="call-bar" id="call-bar">
+  <a class="button" href="tel:0120123456"><svg aria-hidden="true"><use href="#icon-phone"/></svg>電話する</a>
+</div>
+
+<script>
+(function () {
+  /* よくある質問の開閉 */
+  document.querySelectorAll('.faq-button').forEach(function (button) {
+    button.addEventListener('click', function () {
+      var isOpen = button.closest('.faq-item').classList.toggle('is-open');
+      button.setAttribute('aria-expanded', String(isOpen));
+    });
+  });
+
+  var fades = document.querySelectorAll('.fade');
+  var bar = document.getElementById('call-bar');
+  if (!('IntersectionObserver' in window)) {
+    fades.forEach(function (el) { el.classList.add('is-shown'); });
+    bar.classList.add('is-visible');
+    return;
+  }
+
+  /* スクロールに合わせたフェードイン（同時に入った要素は0.1秒ずつずらす） */
+  var fadeObserver = new IntersectionObserver(function (entries) {
+    entries.filter(function (e) { return e.isIntersecting; }).forEach(function (e, i) {
+      e.target.style.transitionDelay = i * 0.1 + 's';
+      e.target.classList.add('is-shown');
+      fadeObserver.unobserve(e.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  fades.forEach(function (el) { fadeObserver.observe(el); });
+
+  /* ファーストビューを過ぎたら固定バーを出す */
+  new IntersectionObserver(function (entries) {
+    var hero = entries[entries.length - 1];
+    bar.classList.toggle('is-visible', !hero.isIntersecting && hero.boundingClientRect.top < 0);
+  }).observe(document.getElementById('hero'));
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
